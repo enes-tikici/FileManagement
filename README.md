@@ -1,24 +1,43 @@
-React File Manager (Folder Structure & Preview)
-Bu proje, karmaşık dosya ve klasör ağaçlarını yönetmek, klasörler arasında gezinmek ve dosya içeriklerini (resim vb.) önizlemek için geliştirilmiş, mimari odaklı bir React uygulamasıdır.
+# 📂 Advanced File Manager Pro
 
-🏗️ Mimari Yapı
-Proje, sürdürülebilirlik ve ölçeklenebilirlik için katmanlı bir mimari üzerine kurulmuştur:
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-Context API: Global uygulama state'i (aktif klasör, seçili dosya vb.) merkezi olarak yönetilir.
+Modern, performanslı ve katmanlı mimari (Layered Architecture) prensipleriyle geliştirilmiş bir dosya yönetim arayüzü. 
 
-Queries (Data Fetching): Dosya ve klasör verileri, asenkron sorgu yapıları (örneğin TanStack Query veya custom fetcher) ile yönetilir.
+---
 
-Services: API istekleri ve veri işleme mantığı bileşenlerden soyutlanarak servis katmanında toplanmıştır.
+## 🚀 Öne Çıkan Özellikler
 
-Layouts: Uygulama, farklı sayfalar için ortak yerleşim düzenleri (Sidebar + Content) sunan bir layout sistemine sahiptir.
+* **🌳 Hiyerarşik Klasör Yapısı:** İç içe geçmiş klasörler arasında akıcı gezinme deneyimi.
+* **🖼️ Smart Preview:** Resim dosyaları için anlık ve yüksek kaliteli modal önizleme.
+* **🏗️ Layered Architecture:** Business logic ve UI tamamen birbirinden izole edildi.
+* **📱 Ultra Responsive:** Tüm cihazlarda (Mobil, Tablet, Desktop) kusursuz görünüm.
 
-Modals: Klasör oluşturma veya detay görüntüleme gibi işlemler için global/lokal modal yönetimi mevcuttur.
+---
 
-✨ Özellikler
-📂 Hiyerarşik Klasör Yapısı: Sınırsız derinlikte klasörleme ve gezinme desteği.
+## 🏗️ Proje Mimarisi (Tech Stack)
 
-🖼️ Gelişmiş Resim Önizleme: Seçilen resim dosyalarını modal üzerinden yüksek çözünürlüklü görüntüleme.
+Bu proje sadece bir arayüz değil, ölçeklenebilir bir yapı üzerine kuruldu:
 
-🛠️ Modüler Mimari: Business logic (iş mantığı) ve UI (arayüz) tamamen ayrılmış durumda.
+| Katman | Açıklama |
+| :--- | :--- |
+| **Context API** | Global state ve klasör ağacı yönetimi. |
+| **Services** | API entegrasyonu ve veri servisleri katmanı. |
+| **Queries** | Veri çekme mantığı ve asenkron operasyon yönetimi. |
+| **Layouts** | Sayfa yerleşim şablonları (Dashboard/Content). |
+| **Modals** | Dinamik modal yönetim sistemi. |
 
-🎨 Custom Layouts: Uygulama genelinde tutarlı bir görünüm sağlayan yerleşim şablonları.
+---
+
+## 📁 Dosya Yapısı
+
+```bash
+src/
+ ├── context/      # Global State Yönetimi
+ ├── layouts/      # Sayfa Şablonları (Main/Auth)
+ ├── modals/       # Dinamik Popup Yapıları
+ ├── services/     # API & Veri Katmanı
+ ├── queries/      # Data Fetching Logic
+ ├── components/   # UI Parçaları
+ └── assets/       # Stil ve Görseller
